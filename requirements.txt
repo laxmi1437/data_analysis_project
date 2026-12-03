@@ -1,0 +1,7 @@
+requirements.txt
+Ipykernel
+Pandas
+numpy
+Matplotlib
+Seaborn
+Plotly
